@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use pqblocks-cbom-ccf in research or compliance tooling, please cite it using the metadata below."
+type: software
+title: "pqblocks-cbom-ccf: CycloneDX CBOM CCF Conformance Validator"
+version: "0.1.0"
+date-released: "2026-12-07"
+license: Apache-2.0
+repository-code: "https://github.com/PQBlocks/cbom-ccf"
+url: "https://pqblocks.github.io"
+authors:
+  - family-names: Dubey
+    given-names: Govind
+    email: "govinddubeycse+pqblocks@gmail.com"
+keywords:
+  - post-quantum cryptography
+  - cbom
+  - cyclonedx
+  - ccf
+  - conformance

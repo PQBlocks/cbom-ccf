@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*,cover
+*.egg-info/
+.eggs/
+build/
+dist/
+.coverage
+coverage_html/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+bench/runs/

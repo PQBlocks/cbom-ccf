@@ -1,0 +1,32 @@
+{
+  "bomFormat": "CycloneDX 1.7",
+  "specVersion": "1.7",
+  "serialNumber": "2026-1121-001",
+  "components": [
+    {
+      "uuid": "uuid-1",
+      "componentId": "ex. component.crypto-lib",
+      "type": "library",
+      "name": "crypto-lib",
+      "properties": [
+        {
+          "name": "appliedquantum:pqc:vulnerabilityStatus",
+          "value": "not-vulnerable"
+        },
+        {
+          "name": "appliedquantum:conc:serviceRef",
+          "value": "ex.service.payment-gateway"
+        },
+        {
+          "name": "appliedquantum:conc:evidenceTier",
+          "value": "3"
+        },
+        {
+          "name": "pki:trustAnchorRef",
+          "value": "ex.trust-anchor.root-ca"
+        }
+      ]
+    }
+  ],
+  "version": "1.0"
+}

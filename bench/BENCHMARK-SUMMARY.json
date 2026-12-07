@@ -1,0 +1,635 @@
+{
+  "benchmark_suite": "pqblocks-cbom-ccf",
+  "product_name": "pqblocks_cbom_ccf",
+  "product_version": "0.1.0",
+  "incumbent_name": "cyclonedx-python-lib",
+  "incumbent_version": "11.14.0",
+  "hardware_fingerprint": {
+    "cpu": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+    "threads": "8",
+    "governor": "powersave",
+    "ram_gb": "23.3"
+  },
+  "tuning_budget": "default API invocation (symmetry across both implementations, 0 tuning iterations)",
+  "runs_per_workload": 12,
+  "bootstrap_iterations": 2000,
+  "memory_metric": "tracemalloc per-run peak KB",
+  "ci_method": "percentile bootstrap 95% CI (seed=42, B=2000)",
+  "workloads": [
+    {
+      "case_id": "KAT-ccf-l1-base.json-CCF-1",
+      "component_count": 1,
+      "ccf_level": "CCF-1",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.0754,
+        "ci95_ms": [
+          0.0728,
+          0.0873
+        ],
+        "median_kb": 2.42,
+        "ci95_kb": [
+          2.42,
+          2.42
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 0.8774,
+        "ci95_ms": [
+          0.8251,
+          0.9216
+        ],
+        "median_kb": 34.08,
+        "ci95_kb": [
+          33.91,
+          34.7
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 11.64
+    },
+    {
+      "case_id": "KAT-ccf-l2-extended.json-CCF-2",
+      "component_count": 1,
+      "ccf_level": "CCF-2",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.0945,
+        "ci95_ms": [
+          0.0859,
+          0.1035
+        ],
+        "median_kb": 2.92,
+        "ci95_kb": [
+          2.92,
+          2.92
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 1.0141,
+        "ci95_ms": [
+          0.9067,
+          1.0502
+        ],
+        "median_kb": 35.02,
+        "ci95_kb": [
+          34.92,
+          36.02
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 10.73
+    },
+    {
+      "case_id": "KAT-ccf-l3-full.json-CCF-3",
+      "component_count": 1,
+      "ccf_level": "CCF-3",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.1138,
+        "ci95_ms": [
+          0.102,
+          0.1575
+        ],
+        "median_kb": 2.95,
+        "ci95_kb": [
+          2.95,
+          2.95
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 1.1986,
+        "ci95_ms": [
+          1.156,
+          1.4846
+        ],
+        "median_kb": 35.82,
+        "ci95_kb": [
+          35.82,
+          36.29
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 10.53
+    },
+    {
+      "case_id": "SIZE-2-CCF-1",
+      "component_count": 2,
+      "ccf_level": "CCF-1",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.0829,
+        "ci95_ms": [
+          0.0823,
+          0.0874
+        ],
+        "median_kb": 2.48,
+        "ci95_kb": [
+          2.48,
+          2.48
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 1.1882,
+        "ci95_ms": [
+          1.1711,
+          1.2103
+        ],
+        "median_kb": 48.12,
+        "ci95_kb": [
+          48.0,
+          48.82
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 14.33
+    },
+    {
+      "case_id": "SIZE-2-CCF-2",
+      "component_count": 2,
+      "ccf_level": "CCF-2",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.128,
+        "ci95_ms": [
+          0.1243,
+          0.133
+        ],
+        "median_kb": 3.0,
+        "ci95_kb": [
+          3.0,
+          3.0
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 1.6104,
+        "ci95_ms": [
+          1.5493,
+          1.6339
+        ],
+        "median_kb": 51.04,
+        "ci95_kb": [
+          51.04,
+          52.15
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 12.58
+    },
+    {
+      "case_id": "SIZE-2-CCF-3",
+      "component_count": 2,
+      "ccf_level": "CCF-3",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.1421,
+        "ci95_ms": [
+          0.1378,
+          0.1459
+        ],
+        "median_kb": 3.06,
+        "ci95_kb": [
+          3.06,
+          3.06
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 1.7189,
+        "ci95_ms": [
+          1.6873,
+          1.7939
+        ],
+        "median_kb": 52.44,
+        "ci95_kb": [
+          52.44,
+          52.44
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 12.1
+    },
+    {
+      "case_id": "SIZE-5-CCF-1",
+      "component_count": 5,
+      "ccf_level": "CCF-1",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.1329,
+        "ci95_ms": [
+          0.1297,
+          0.1501
+        ],
+        "median_kb": 2.58,
+        "ci95_kb": [
+          2.58,
+          2.58
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 3.0453,
+        "ci95_ms": [
+          2.7092,
+          3.3053
+        ],
+        "median_kb": 93.31,
+        "ci95_kb": [
+          93.31,
+          93.78
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 22.91
+    },
+    {
+      "case_id": "SIZE-5-CCF-2",
+      "component_count": 5,
+      "ccf_level": "CCF-2",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.2251,
+        "ci95_ms": [
+          0.2113,
+          0.2299
+        ],
+        "median_kb": 3.31,
+        "ci95_kb": [
+          3.31,
+          3.31
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 3.5434,
+        "ci95_ms": [
+          3.4361,
+          3.6059
+        ],
+        "median_kb": 100.0,
+        "ci95_kb": [
+          100.0,
+          100.0
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 15.74
+    },
+    {
+      "case_id": "SIZE-5-CCF-3",
+      "component_count": 5,
+      "ccf_level": "CCF-3",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.5477,
+        "ci95_ms": [
+          0.5263,
+          0.5655
+        ],
+        "median_kb": 3.5,
+        "ci95_kb": [
+          3.5,
+          3.5
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 7.3321,
+        "ci95_ms": [
+          7.2557,
+          7.6078
+        ],
+        "median_kb": 102.84,
+        "ci95_kb": [
+          102.84,
+          102.84
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 13.39
+    },
+    {
+      "case_id": "SIZE-15-CCF-1",
+      "component_count": 15,
+      "ccf_level": "CCF-1",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.2725,
+        "ci95_ms": [
+          0.2629,
+          0.2812
+        ],
+        "median_kb": 2.89,
+        "ci95_kb": [
+          2.89,
+          2.89
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 8.5197,
+        "ci95_ms": [
+          8.3982,
+          8.9021
+        ],
+        "median_kb": 243.57,
+        "ci95_kb": [
+          243.57,
+          243.57
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 31.26
+    },
+    {
+      "case_id": "SIZE-15-CCF-2",
+      "component_count": 15,
+      "ccf_level": "CCF-2",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.5395,
+        "ci95_ms": [
+          0.5239,
+          0.5521
+        ],
+        "median_kb": 4.03,
+        "ci95_kb": [
+          4.03,
+          4.03
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 11.392,
+        "ci95_ms": [
+          10.9985,
+          11.6741
+        ],
+        "median_kb": 262.25,
+        "ci95_kb": [
+          262.25,
+          262.25
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 21.12
+    },
+    {
+      "case_id": "SIZE-15-CCF-3",
+      "component_count": 15,
+      "ccf_level": "CCF-3",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.6722,
+        "ci95_ms": [
+          0.6502,
+          0.7185
+        ],
+        "median_kb": 4.72,
+        "ci95_kb": [
+          4.72,
+          4.72
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 13.2863,
+        "ci95_ms": [
+          12.3762,
+          14.3083
+        ],
+        "median_kb": 269.67,
+        "ci95_kb": [
+          269.67,
+          269.67
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 19.77
+    },
+    {
+      "case_id": "SIZE-50-CCF-1",
+      "component_count": 50,
+      "ccf_level": "CCF-1",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 0.7119,
+        "ci95_ms": [
+          0.7002,
+          0.7328
+        ],
+        "median_kb": 3.98,
+        "ci95_kb": [
+          3.98,
+          3.98
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 30.4265,
+        "ci95_ms": [
+          29.9572,
+          33.1493
+        ],
+        "median_kb": 770.61,
+        "ci95_kb": [
+          770.61,
+          770.61
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 42.74
+    },
+    {
+      "case_id": "SIZE-50-CCF-2",
+      "component_count": 50,
+      "ccf_level": "CCF-2",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 1.5738,
+        "ci95_ms": [
+          1.5417,
+          1.6651
+        ],
+        "median_kb": 6.91,
+        "ci95_kb": [
+          6.91,
+          6.91
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 41.8726,
+        "ci95_ms": [
+          39.404,
+          44.5987
+        ],
+        "median_kb": 831.21,
+        "ci95_kb": [
+          831.21,
+          832.08
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 26.61
+    },
+    {
+      "case_id": "SIZE-50-CCF-3",
+      "component_count": 50,
+      "ccf_level": "CCF-3",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 2.1078,
+        "ci95_ms": [
+          2.0968,
+          2.1364
+        ],
+        "median_kb": 9.03,
+        "ci95_kb": [
+          9.03,
+          9.03
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 45.2885,
+        "ci95_ms": [
+          44.8369,
+          46.4063
+        ],
+        "median_kb": 855.07,
+        "ci95_kb": [
+          855.07,
+          855.07
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 21.49
+    },
+    {
+      "case_id": "SIZE-100-CCF-1",
+      "component_count": 100,
+      "ccf_level": "CCF-1",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 1.3385,
+        "ci95_ms": [
+          1.3102,
+          1.3963
+        ],
+        "median_kb": 6.12,
+        "ci95_kb": [
+          6.12,
+          6.12
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 68.0641,
+        "ci95_ms": [
+          65.4587,
+          72.8233
+        ],
+        "median_kb": 1525.0,
+        "ci95_kb": [
+          1525.0,
+          1526.96
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 50.85
+    },
+    {
+      "case_id": "SIZE-100-CCF-2",
+      "component_count": 100,
+      "ccf_level": "CCF-2",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 3.2403,
+        "ci95_ms": [
+          3.132,
+          3.4801
+        ],
+        "median_kb": 11.23,
+        "ci95_kb": [
+          11.23,
+          11.23
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 88.9835,
+        "ci95_ms": [
+          86.2427,
+          91.1838
+        ],
+        "median_kb": 1646.04,
+        "ci95_kb": [
+          1646.04,
+          1646.04
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 27.46
+    },
+    {
+      "case_id": "SIZE-100-CCF-3",
+      "component_count": 100,
+      "ccf_level": "CCF-3",
+      "n_runs": 12,
+      "ours": {
+        "median_ms": 4.3729,
+        "ci95_ms": [
+          4.2837,
+          5.3552
+        ],
+        "median_kb": 14.89,
+        "ci95_kb": [
+          14.89,
+          14.89
+        ],
+        "success": true
+      },
+      "incumbent": {
+        "median_ms": 107.6974,
+        "ci95_ms": [
+          98.7101,
+          119.3053
+        ],
+        "median_kb": 1693.52,
+        "ci95_kb": [
+          1693.52,
+          1693.52
+        ],
+        "success": true
+      },
+      "output_equality": true,
+      "speedup": 24.63
+    }
+  ],
+  "loss_count": 0,
+  "total_cases": 18,
+  "regeneration_command": "PYTHONPATH=src python3 bench/run_benchmarks.py"
+}

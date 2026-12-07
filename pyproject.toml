@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqblocks-cbom-ccf"
+version = "0.1.0"
+description = "CycloneDX CBOM CCF conformance validator"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Govind Dubey", email = "govinddubeycse+pqblocks@gmail.com"},
+]
+maintainers = [
+    {name = "Govind Dubey", email = "govinddubeycse+pqblocks@gmail.com"},
+]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security :: Cryptography",
+    "Typing :: Typed",
+]
+dependencies = [
+    "cyclonedx-python-lib>=11.12.0",
+]
+
+[project.urls]
+Homepage = "https://pqblocks.github.io"
+Repository = "https://github.com/PQBlocks/cbom-ccf"
+Documentation = "https://pqblocks.github.io"
+Issues = "https://github.com/PQBlocks/cbom-ccf/issues"
+
+[project.scripts]
+pqblocks-cbom-ccf = "pqblocks_cbom_ccf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pqblocks_cbom_ccf = ["py.typed"]

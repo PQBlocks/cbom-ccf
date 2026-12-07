@@ -1,0 +1,68 @@
+{
+  "bomFormat": "CycloneDX 1.7",
+  "specVersion": "1.7",
+  "serialNumber": "2026-1121-003",
+  "components": [
+    {
+      "uuid": "uuid-3",
+      "componentId": "ex. component.hsm",
+      "type": "hardware",
+      "name": "hsm-module",
+      "properties": [
+        {
+          "name": "appliedquantum:pqc:vulnerabilityStatus",
+          "value": "not-vulnerable"
+        },
+        {
+          "name": "appliedquantum:conc:serviceRef",
+          "value": "ex.service.payment-gateway"
+        },
+        {
+          "name": "appliedquantum:conc:evidenceTier",
+          "value": "3"
+        },
+        {
+          "name": "pki:trustAnchorRef",
+          "value": "ex.trust-anchor.root-ca"
+        },
+        {
+          "name": "appliedquantum:pqc:algorithmIdentifier",
+          "value": "2.16.840.1.101.3.4.3.17"
+        },
+        {
+          "name": "appliedquantum:pqc:keySize",
+          "value": 2432
+        },
+        {
+          "name": "appliedquantum:pqc:parameterSet",
+          "value": "ML-KEM-768"
+        },
+        {
+          "name": "appliedquantum:pqc:certificationStatus",
+          "value": "certified"
+        },
+        {
+          "name": "appliedquantum:pqc:transitionPolicy",
+          "value": "https://example.com/pqc-transition-policy"
+        },
+        {
+          "name": "appliedquantum:pqc:compensatoryControls",
+          "value": true
+        },
+        {
+          "name": "appliedquantum:pqc:observationWindow",
+          "value": "P1Y2M10D"
+        },
+        {
+          "name": "appliedquantum:conc:coverageNumerator",
+          "value": 950
+        },
+        {
+          "name": "appliedquantum:conc:relationshipRef",
+          "value": "ex.relationship.ancestor"
+        }
+      ]
+    }
+  ],
+  "version": "1.0"
+}
