@@ -3,6 +3,9 @@
 [![Status: Stable](https://img.shields.io/badge/status-Stable-059669.svg)](https://pqblocks.github.io)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python: >=3.10](https://img.shields.io/badge/python-%3E%3D3.10-blue.svg)](pyproject.toml)
+[![CI](https://github.com/PQBlocks/cbom-ccf/actions/workflows/ci.yml/badge.svg)](https://github.com/PQBlocks/cbom-ccf/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/pqblocks-cbom-ccf.svg)](https://pypi.org/project/pqblocks-cbom-ccf/)
+[![Docs](https://img.shields.io/badge/docs-pqblocks.github.io-0f172a.svg)](https://pqblocks.github.io/packages/cbom-ccf/)
 
 CycloneDX Cryptographic Bill of Materials (CBOM) conformance validator for the **Applied Quantum CBOM Profile v1.0-RC** and **CCF CBOM Conformance Statement v1.0-RC** (`CCF-1`, `CCF-2`, and `CCF-3`).
 
@@ -13,6 +16,8 @@ CycloneDX Cryptographic Bill of Materials (CBOM) conformance validator for the *
 ## Quickstart
 
 ### Installation
+
+**PyPI:** [https://pypi.org/project/pqblocks-cbom-ccf/](https://pypi.org/project/pqblocks-cbom-ccf/) · **Docs:** [https://pqblocks.github.io/packages/cbom-ccf/](https://pqblocks.github.io/packages/cbom-ccf/)
 
 ```bash
 pip install pqblocks-cbom-ccf
